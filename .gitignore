@@ -1,0 +1,29 @@
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hypr backups
+*.bak
+*.bak.*
+
+# Neovim local settings
+.config/nvim/.neoconf.json
+
+# Swap & temp files
+*.swp
+*.swo
+*~
+
+# Python cache (لو استخدمت Python)
+__pycache__/
+*.pyc
